@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T09:00:21.291950+00:00",
+  "generated_at": "2026-12-29T09:00:20.432604+00:00",
   "game_count": 18,
   "games": [
     {
       "game_name": "+1 Magic Evolution",
       "universe_id": "10123898404",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-27",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-05-28",
@@ -673,6 +673,10 @@
         {
           "date": "2026-12-27",
           "ccu": 5.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 1.0
         }
       ],
       "predicted_segments": [
@@ -1480,14 +1484,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 4,
-          "coverage_pct": 33.33333333333333,
+          "observed_days": 5,
+          "coverage_pct": 41.66666666666667,
           "status": "partial",
           "predicted_avg_ccu": 3041.3792494445324,
-          "partial_real_avg_ccu": 5.25,
-          "running_actual_avg_ccu": 5.25,
-          "running_absolute_error": 3036.1292494445324,
-          "running_absolute_percentage_error": 57831.033322753,
+          "partial_real_avg_ccu": 4.4,
+          "running_actual_avg_ccu": 4.4,
+          "running_absolute_error": 3036.9792494445323,
+          "running_absolute_percentage_error": 69022.25566919391,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -1511,7 +1515,7 @@
       "game_name": "+1 Muscle to Arm Wrestle",
       "universe_id": "10020612607",
       "forecast_origin_date": "2026-07-19",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-04-15",
@@ -2265,7 +2269,11 @@
         },
         {
           "date": "2026-12-28",
-          "ccu": 244.0
+          "ccu": 250.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 268.0
         }
       ],
       "predicted_segments": [
@@ -3040,14 +3048,14 @@
           "start_date": "2026-12-21",
           "end_date": "2027-01-03",
           "expected_days": 14,
-          "observed_days": 8,
-          "coverage_pct": 57.14285714285714,
+          "observed_days": 9,
+          "coverage_pct": 64.28571428571429,
           "status": "partial",
           "predicted_avg_ccu": 2471.685313734535,
-          "partial_real_avg_ccu": 329.625,
-          "running_actual_avg_ccu": 329.625,
-          "running_absolute_error": 2142.060313734535,
-          "running_absolute_percentage_error": 649.8476492179097,
+          "partial_real_avg_ccu": 323.44444444444446,
+          "running_actual_avg_ccu": 323.44444444444446,
+          "running_absolute_error": 2148.240869290091,
+          "running_absolute_percentage_error": 664.1761533359951,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -3092,7 +3100,7 @@
       "game_name": "1 Speed Keyboard Escape",
       "universe_id": "9584852943",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-02-08",
@@ -4246,7 +4254,11 @@
         },
         {
           "date": "2026-12-28",
-          "ccu": 9380.0
+          "ccu": 10525.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 9604.0
         }
       ],
       "predicted_segments": [
@@ -5054,14 +5066,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 6,
-          "coverage_pct": 50.0,
+          "observed_days": 7,
+          "coverage_pct": 58.333333333333336,
           "status": "partial",
           "predicted_avg_ccu": 51672.106724249556,
-          "partial_real_avg_ccu": 12008.166666666666,
-          "running_actual_avg_ccu": 12008.166666666666,
-          "running_absolute_error": 39663.94005758289,
-          "running_absolute_percentage_error": 330.3080408409518,
+          "partial_real_avg_ccu": 11828.285714285714,
+          "running_actual_avg_ccu": 11828.285714285714,
+          "running_absolute_error": 39843.82100996384,
+          "running_absolute_percentage_error": 336.8520339497897,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -5085,7 +5097,7 @@
       "game_name": "+1 Strength Per Click",
       "universe_id": "10098095975",
       "forecast_origin_date": "2026-08-01",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-05-03",
@@ -5724,6 +5736,10 @@
         {
           "date": "2026-12-28",
           "ccu": 338.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 345.0
         }
       ],
       "predicted_segments": [
@@ -6429,14 +6445,14 @@
           "start_date": "2026-12-20",
           "end_date": "2027-01-02",
           "expected_days": 14,
-          "observed_days": 8,
-          "coverage_pct": 57.14285714285714,
+          "observed_days": 9,
+          "coverage_pct": 64.28571428571429,
           "status": "partial",
           "predicted_avg_ccu": 5323.563552001724,
-          "partial_real_avg_ccu": 320.125,
-          "running_actual_avg_ccu": 320.125,
-          "running_absolute_error": 5003.438552001724,
-          "running_absolute_percentage_error": 1562.9640146823033,
+          "partial_real_avg_ccu": 322.8888888888889,
+          "running_actual_avg_ccu": 322.8888888888889,
+          "running_absolute_error": 5000.674663112835,
+          "running_absolute_percentage_error": 1548.7292487273062,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -6502,7 +6518,7 @@
       "game_name": "99 Nights in the Forest",
       "universe_id": "7326934954",
       "forecast_origin_date": "2026-07-26",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2025-05-25",
@@ -8636,7 +8652,11 @@
         },
         {
           "date": "2026-12-28",
-          "ccu": 178304.0
+          "ccu": 170487.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 183273.0
         }
       ],
       "predicted_segments": [
@@ -9435,14 +9455,14 @@
           "start_date": "2026-12-28",
           "end_date": "2027-01-10",
           "expected_days": 14,
-          "observed_days": 1,
-          "coverage_pct": 7.142857142857142,
+          "observed_days": 2,
+          "coverage_pct": 14.285714285714285,
           "status": "partial",
           "predicted_avg_ccu": 128940.20593097282,
-          "partial_real_avg_ccu": 178304.0,
-          "running_actual_avg_ccu": null,
-          "running_absolute_error": null,
-          "running_absolute_percentage_error": null,
+          "partial_real_avg_ccu": 176880.0,
+          "running_actual_avg_ccu": 176880.0,
+          "running_absolute_error": 47939.79406902718,
+          "running_absolute_percentage_error": 27.103004335723192,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -9487,7 +9507,7 @@
       "game_name": "Anime Card Chronicles",
       "universe_id": "9844129216",
       "forecast_origin_date": "2026-08-10",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-06-23",
@@ -9842,6 +9862,10 @@
         {
           "date": "2026-12-28",
           "ccu": 735.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 755.0
         }
       ],
       "predicted_segments": [
@@ -10534,11 +10558,11 @@
           "start_date": "2026-12-29",
           "end_date": "2027-01-11",
           "expected_days": 14,
-          "observed_days": 0,
-          "coverage_pct": 0.0,
-          "status": "pending",
+          "observed_days": 1,
+          "coverage_pct": 7.142857142857142,
+          "status": "partial",
           "predicted_avg_ccu": 1847.7764993724145,
-          "partial_real_avg_ccu": null,
+          "partial_real_avg_ccu": 755.0,
           "running_actual_avg_ccu": null,
           "running_absolute_error": null,
           "running_absolute_percentage_error": null,
@@ -10607,7 +10631,7 @@
       "game_name": "Anime Expeditions",
       "universe_id": "7613921865",
       "forecast_origin_date": "2026-08-06",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-07-14",
@@ -11034,6 +11058,10 @@
         {
           "date": "2026-12-28",
           "ccu": 694.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 1487.0
         }
       ],
       "predicted_segments": [
@@ -11763,14 +11791,14 @@
           "start_date": "2026-12-25",
           "end_date": "2027-01-07",
           "expected_days": 14,
-          "observed_days": 3,
-          "coverage_pct": 21.428571428571427,
+          "observed_days": 4,
+          "coverage_pct": 28.57142857142857,
           "status": "partial",
           "predicted_avg_ccu": 62600.292667456975,
-          "partial_real_avg_ccu": 747.6666666666666,
-          "running_actual_avg_ccu": 747.6666666666666,
-          "running_absolute_error": 61852.62600079031,
-          "running_absolute_percentage_error": 8272.754257796296,
+          "partial_real_avg_ccu": 932.5,
+          "running_actual_avg_ccu": 932.5,
+          "running_absolute_error": 61667.792667456975,
+          "running_absolute_percentage_error": 6613.168114472597,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -11836,7 +11864,7 @@
       "game_name": "Bee Swarm Simulator",
       "universe_id": "601130232",
       "forecast_origin_date": "2026-07-29",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2024-09-05",
@@ -15034,7 +15062,11 @@
         },
         {
           "date": "2026-12-28",
-          "ccu": 202654.0
+          "ccu": 221105.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 205676.0
         }
       ],
       "predicted_segments": [
@@ -15800,14 +15832,14 @@
           "start_date": "2026-12-17",
           "end_date": "2026-12-30",
           "expected_days": 14,
-          "observed_days": 12,
-          "coverage_pct": 85.71428571428571,
+          "observed_days": 13,
+          "coverage_pct": 92.85714285714286,
           "status": "partial",
           "predicted_avg_ccu": 17161.677936018947,
-          "partial_real_avg_ccu": 141867.25,
-          "running_actual_avg_ccu": 141867.25,
-          "running_absolute_error": 124705.57206398106,
-          "running_absolute_percentage_error": 87.9030023236378,
+          "partial_real_avg_ccu": 148194.92307692306,
+          "running_actual_avg_ccu": 148194.92307692306,
+          "running_absolute_error": 131033.24514090412,
+          "running_absolute_percentage_error": 88.41952370587562,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -15873,7 +15905,7 @@
       "game_name": "Climb and Drop a Lucky Block",
       "universe_id": "10189601764",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-05-28",
@@ -16468,6 +16500,10 @@
         {
           "date": "2026-12-28",
           "ccu": 70.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 85.0
         }
       ],
       "predicted_segments": [
@@ -17251,14 +17287,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 5,
-          "coverage_pct": 41.66666666666667,
+          "observed_days": 6,
+          "coverage_pct": 50.0,
           "status": "partial",
           "predicted_avg_ccu": 2341.422262404564,
-          "partial_real_avg_ccu": 91.6,
-          "running_actual_avg_ccu": 91.6,
-          "running_absolute_error": 2249.8222624045643,
-          "running_absolute_percentage_error": 2456.137841053018,
+          "partial_real_avg_ccu": 90.5,
+          "running_actual_avg_ccu": 90.5,
+          "running_absolute_error": 2250.922262404564,
+          "running_absolute_percentage_error": 2487.2069197840488,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -17282,7 +17318,7 @@
       "game_name": "Evomon",
       "universe_id": "9826885587",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-06-16",
@@ -17805,6 +17841,10 @@
         {
           "date": "2026-12-28",
           "ccu": 1247.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 1193.0
         }
       ],
       "predicted_segments": [
@@ -18588,14 +18628,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 5,
-          "coverage_pct": 41.66666666666667,
+          "observed_days": 6,
+          "coverage_pct": 50.0,
           "status": "partial",
           "predicted_avg_ccu": 16399.725186673957,
-          "partial_real_avg_ccu": 1507.2,
-          "running_actual_avg_ccu": 1507.2,
-          "running_absolute_error": 14892.525186673956,
-          "running_absolute_percentage_error": 988.0921700287922,
+          "partial_real_avg_ccu": 1454.8333333333333,
+          "running_actual_avg_ccu": 1454.8333333333333,
+          "running_absolute_error": 14944.891853340623,
+          "running_absolute_percentage_error": 1027.258003437321,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -18619,7 +18659,7 @@
       "game_name": "Iron Soul: Dungeon",
       "universe_id": "9910245722",
       "forecast_origin_date": "2026-08-16",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-06-21",
@@ -19186,6 +19226,10 @@
         {
           "date": "2026-12-28",
           "ccu": 468.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 452.0
         }
       ],
       "predicted_segments": [
@@ -19894,14 +19938,14 @@
           "start_date": "2026-12-21",
           "end_date": "2027-01-03",
           "expected_days": 14,
-          "observed_days": 7,
-          "coverage_pct": 50.0,
+          "observed_days": 8,
+          "coverage_pct": 57.14285714285714,
           "status": "partial",
           "predicted_avg_ccu": 11264.316097380904,
-          "partial_real_avg_ccu": 611.8571428571429,
-          "running_actual_avg_ccu": 611.8571428571429,
-          "running_absolute_error": 10652.458954523761,
-          "running_absolute_percentage_error": 1741.0042652735542,
+          "partial_real_avg_ccu": 591.875,
+          "running_actual_avg_ccu": 591.875,
+          "running_absolute_error": 10672.441097380904,
+          "running_absolute_percentage_error": 1803.1579467591814,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -21064,7 +21108,7 @@
       "game_name": "Murder Mystery 2",
       "universe_id": "66654135",
       "forecast_origin_date": "2026-07-26",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2024-09-05",
@@ -24250,7 +24294,11 @@
         },
         {
           "date": "2026-12-28",
-          "ccu": 541386.0
+          "ccu": 292807.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 185567.0
         }
       ],
       "predicted_segments": [
@@ -25049,14 +25097,14 @@
           "start_date": "2026-12-28",
           "end_date": "2027-01-10",
           "expected_days": 14,
-          "observed_days": 1,
-          "coverage_pct": 7.142857142857142,
+          "observed_days": 2,
+          "coverage_pct": 14.285714285714285,
           "status": "partial",
           "predicted_avg_ccu": 50534.818441424344,
-          "partial_real_avg_ccu": 541386.0,
-          "running_actual_avg_ccu": null,
-          "running_absolute_error": null,
-          "running_absolute_percentage_error": null,
+          "partial_real_avg_ccu": 239187.0,
+          "running_actual_avg_ccu": 239187.0,
+          "running_absolute_error": 188652.18155857566,
+          "running_absolute_percentage_error": 78.87225541462357,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -25101,7 +25149,7 @@
       "game_name": "Random Mafia Shooter",
       "universe_id": "6964415405",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2025-05-13",
@@ -27240,6 +27288,10 @@
         {
           "date": "2026-12-28",
           "ccu": 190.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 217.0
         }
       ],
       "predicted_segments": [
@@ -28011,14 +28063,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 5,
-          "coverage_pct": 41.66666666666667,
+          "observed_days": 6,
+          "coverage_pct": 50.0,
           "status": "partial",
           "predicted_avg_ccu": 1319.297461792079,
-          "partial_real_avg_ccu": 244.4,
-          "running_actual_avg_ccu": 244.4,
-          "running_absolute_error": 1074.897461792079,
-          "running_absolute_percentage_error": 439.81074541410754,
+          "partial_real_avg_ccu": 239.83333333333334,
+          "running_actual_avg_ccu": 239.83333333333334,
+          "running_absolute_error": 1079.4641284587458,
+          "running_absolute_percentage_error": 450.08928219266676,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -28042,7 +28094,7 @@
       "game_name": "San Diego Border Roleplay",
       "universe_id": "9855761734",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-05-11",
@@ -28705,6 +28757,10 @@
         {
           "date": "2026-12-28",
           "ccu": 4888.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 4740.0
         }
       ],
       "predicted_segments": [
@@ -29488,14 +29544,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 5,
-          "coverage_pct": 41.66666666666667,
+          "observed_days": 6,
+          "coverage_pct": 50.0,
           "status": "partial",
           "predicted_avg_ccu": 7555.299120028057,
-          "partial_real_avg_ccu": 6519.6,
-          "running_actual_avg_ccu": 6519.6,
-          "running_absolute_error": 1035.6991200280563,
-          "running_absolute_percentage_error": 15.885930425609796,
+          "partial_real_avg_ccu": 6223.0,
+          "running_actual_avg_ccu": 6223.0,
+          "running_absolute_error": 1332.2991200280567,
+          "running_absolute_percentage_error": 21.409273984060047,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -29519,7 +29575,7 @@
       "game_name": "Scale Slimy Fish",
       "universe_id": "10299611114",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-27",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-06-14",
@@ -30029,6 +30085,10 @@
         },
         {
           "date": "2026-12-27",
+          "ccu": 8.0
+        },
+        {
+          "date": "2026-12-29",
           "ccu": 8.0
         }
       ],
@@ -30801,14 +30861,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 4,
-          "coverage_pct": 33.33333333333333,
+          "observed_days": 5,
+          "coverage_pct": 41.66666666666667,
           "status": "partial",
           "predicted_avg_ccu": 4203.756542616103,
-          "partial_real_avg_ccu": 8.75,
-          "running_actual_avg_ccu": 8.75,
-          "running_absolute_error": 4195.006542616103,
-          "running_absolute_percentage_error": 47942.93191561261,
+          "partial_real_avg_ccu": 8.6,
+          "running_actual_avg_ccu": 8.6,
+          "running_absolute_error": 4195.156542616102,
+          "running_absolute_percentage_error": 48780.890030419796,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -30832,7 +30892,7 @@
       "game_name": "Split or Steal Brainrot",
       "universe_id": "9931060493",
       "forecast_origin_date": "2026-07-07",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-04-22",
@@ -31587,6 +31647,10 @@
         {
           "date": "2026-12-28",
           "ccu": 38.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 36.0
         }
       ],
       "predicted_segments": [
@@ -32358,14 +32422,14 @@
           "start_date": "2026-12-23",
           "end_date": "2027-01-03",
           "expected_days": 12,
-          "observed_days": 5,
-          "coverage_pct": 41.66666666666667,
+          "observed_days": 6,
+          "coverage_pct": 50.0,
           "status": "partial",
           "predicted_avg_ccu": 2539.6411902044324,
-          "partial_real_avg_ccu": 49.8,
-          "running_actual_avg_ccu": 49.8,
-          "running_absolute_error": 2489.841190204432,
-          "running_absolute_percentage_error": 4999.681104828178,
+          "partial_real_avg_ccu": 47.5,
+          "running_actual_avg_ccu": 47.5,
+          "running_absolute_error": 2492.1411902044324,
+          "running_absolute_percentage_error": 5246.613032009332,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
@@ -32389,7 +32453,7 @@
       "game_name": "\u2694\ufe0f Survived 67 Days - Monster Forest \ud83d\udc3a",
       "universe_id": "8995269203",
       "forecast_origin_date": "2026-08-06",
-      "latest_actual_date": "2026-12-28",
+      "latest_actual_date": "2026-12-29",
       "historical": [
         {
           "date": "2026-01-14",
@@ -33536,6 +33600,10 @@
         {
           "date": "2026-12-28",
           "ccu": 167.0
+        },
+        {
+          "date": "2026-12-29",
+          "ccu": 134.0
         }
       ],
       "predicted_segments": [
@@ -34241,14 +34309,14 @@
           "start_date": "2026-12-25",
           "end_date": "2027-01-07",
           "expected_days": 14,
-          "observed_days": 3,
-          "coverage_pct": 21.428571428571427,
+          "observed_days": 4,
+          "coverage_pct": 28.57142857142857,
           "status": "partial",
           "predicted_avg_ccu": 1377.4559913873495,
-          "partial_real_avg_ccu": 203.66666666666666,
-          "running_actual_avg_ccu": 203.66666666666666,
-          "running_absolute_error": 1173.7893247206828,
-          "running_absolute_percentage_error": 576.3286373423974,
+          "partial_real_avg_ccu": 186.25,
+          "running_actual_avg_ccu": 186.25,
+          "running_absolute_error": 1191.2059913873495,
+          "running_absolute_percentage_error": 639.5736866509259,
           "realized_avg_ccu": null,
           "complete": false,
           "absolute_error": null,
